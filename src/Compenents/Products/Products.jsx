@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import Heading from "../Heading/Heading";
+// import ProductList from "../ProductList/ProductList";
 
 
 const Products = () => {
@@ -19,6 +20,7 @@ const Products = () => {
               onClick={()=>setActiveTab(category)}>{category}</button>;
             })}
           </div>
+
         </div>
       </section>
     </div>
