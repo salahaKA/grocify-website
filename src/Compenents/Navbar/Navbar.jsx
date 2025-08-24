@@ -2,14 +2,15 @@ import React from "react";
 import { FaHeart } from "react-icons/fa";
 import { RiShoppingBag4Fill } from "react-icons/ri";
 import { FaSearch } from "react-icons/fa";
+import { MdOutlineMenu } from "react-icons/md";
 
 const Navbar = () => {
   const menuItems = ["About", "Home", "Process", "Contact"];
 
   return (
     <div>
-      <header className="bg-wite">
-        <nav className="max-w-[1400px] mx-auto px-10 h-[14vh] items-center flex justify-between">
+      <header className="bg-white fixed top-0 right-0 left-0 z-50">
+        <nav className="max-w-[1400px] mx-auto px-8 md:h-[14vh] h-[12vh] flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="text-3xl font-bold">
             Gr<span className="text-orange-500 uppercase">o</span>cify
@@ -17,7 +18,7 @@ const Navbar = () => {
 
           {/* Desktop Menu */}
 
-          <ul className="flex items-center gap-x-16">
+          <ul className="md:flex items-center gap-x-16 hidden">
             {menuItems.map((item, index) => (
               <li key={index}>
                 <a
@@ -41,7 +42,7 @@ const Navbar = () => {
           {/* Nav Actions */}
           <div className="flex items-center gap-x-6">
             {/* Search Box */}
-            <div className="flex items-center border-2 border-orange-500 rounded-full overflow-hidden">
+            <div className="md:flex items-center border-2 border-orange-500 rounded-full overflow-hidden hidden">
               <input
                 type="text"
                 name="text"
@@ -67,6 +68,10 @@ const Navbar = () => {
               className="text-zinc-800 text-2xl hover:text-orange-500 transition"
             >
               <RiShoppingBag4Fill />
+            </a>
+            {/* responsive nav */}
+            <a href="#" className="text-zinc-800 text-3xl md:hidden">
+              <MdOutlineMenu/>
             </a>
           </div>
         </nav>
