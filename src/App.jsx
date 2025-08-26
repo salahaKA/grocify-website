@@ -1,5 +1,7 @@
 import React from 'react'
 import Home from './Compenents/Home/Home'
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
+// import Navbar from './Compenents/Navbar/Navbar'
 // import Navbar from './Compenents/Navbar/Navbar'
 
 

@@ -4,6 +4,7 @@ import { RiShoppingBag4Fill } from "react-icons/ri";
 import { FaSearch } from "react-icons/fa";
 import { MdClose, MdOutlineMenu } from "react-icons/md";
 
+
 const Navbar = () => {
   const menuItems = ["About", "Home", "Process", "Contact"];
 
