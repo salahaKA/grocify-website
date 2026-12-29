@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import Heading from "../Heading/Heading";
-// import ProductList from "../ProductList/ProductList";
+import ProductList from "../ProductList/ProductList";
+
+
 
 
 const Products = () => {
